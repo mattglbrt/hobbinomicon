@@ -4,6 +4,78 @@ Append-only. **Newest entry first.** Pre-existing planning history lives in `roa
 
 ---
 
+## 2026-12-08 — Miniswap affiliate: game-page card, legal pages, review-video script
+
+**Commits on `dev`, not pushed or deployed:** `faa7731` (Miniswap card + legal
+pages), `f9fca09` (review-video script draft + dev-only draft news preview).
+**Handoff** (orchestrator 11-23 weekly): no new vlog since the last refresh, so
+the Wed task was only the Hallowtide / Steel Psalm recheck. That recheck is
+still not done and stays in Next. Handoff deleted.
+
+### What Matt settled (2026-12-08)
+- **Joined the Miniswap affiliate program**: the owners asked him to join.
+  Their terms (pasted by Matt): no self-purchases or friends' orders, never
+  speak for Miniswap or promise its prices or policies, paid via Stripe, rate
+  can change, can leave any time.
+- **Miniswap carries:** 40k, Age of Sigmar, Horus Heresy, The Old World, Blood
+  Bowl, Necromunda, Kill Team, Lord of the Rings, Warhammer Fantasy, Infinity,
+  BattleTech, Warmachine, Star Wars Legion. Matt gave the category URL for
+  each; ref format `?ref=the-hobbinomicon`.
+- **Placement:** a card after the body on game pages (chosen over the sidebar).
+- **Announcement post becomes a review video.** Matt will list one of his own
+  minis, buy some, film it, and compare against eBay and a store trade-in.
+  The post stays a draft until he has done that. Filming is on the planner
+  for Fri 12-11.
+
+### Done
+- `src/components/MiniswapCard.astro`: "Buy it secondhand / Find <game> on
+  Miniswap", disclosure built into the component (same rule as
+  PartnerStore), link `rel="sponsored nofollow noopener"`. Copy says we don't
+  run Miniswap and prices, listings and policies are theirs.
+- `src/data/miniswap.json`: links keyed by game slug, with `_rules`. The card
+  renders only for a non-empty link. **9 live pages:** blood-bowl,
+  necromunda, kill-team, infinity, battletech, warmachine, plus warcry and
+  warhammer-underworlds (AoS category) and mordheim (WFB category), which
+  were my calls, flagged to Matt and not objected to. age-of-sigmar-spearhead
+  also has the AoS link but is a draft. 40k, Horus Heresy, Old World, LotR
+  and Legion have no directory page.
+- **Legal pages, all dated December 8, 2026:** Terms §5 is now "External and
+  Affiliate Links" (names Corvus Belli and Miniswap; we don't speak for
+  partners; orders are between buyer and retailer). New Privacy §4.7
+  "Affiliate Partners" (no affiliate script or cookie on the site; the link
+  carries the referral; partner cookies on their site). Corvus Belli was
+  missing from the privacy policy before. The Disclaimer's "one exception"
+  line now names both partners.
+- **Draft post** `src/content/news/hobbinomicon-joins-miniswap-affiliate-program.mdx`,
+  rewritten as a video outline / script: cold open, why it matters ("crazy
+  to me"), disclosure, what Miniswap is, selling, buying, head to head with
+  eBay and trade-in (callback to the $190 → ~$41 fees → ~$135 Thousand Sons
+  example from the besides-eBay guide), liked/didn't, verdict, site changes
+  + outro, description copy, shot checklist. Every experience line and the
+  verdict are [FILL IN] for Matt.
+- `src/pages/news/[slug].astro`: draft news posts get a page on `astro dev`
+  only, so Matt can preview by URL. Production builds still skip them.
+- Builds passed. A dummy-link test build confirmed the card renders with the
+  link and is absent without one. `youtube-stats.json` was not touched.
+- Planner: added Fri major "Miniswap review: list a mini, buy some (direct,
+  not ref link), film it + eBay/trade-in comparison" at Matt's request.
+
+### Found
+- **miniswap.com is a parked GoDaddy for-sale domain.** The real site is
+  miniswap.gg. Miniswap returns 403 to curl, so no link was checked from here.
+- `voice.md` is not in this repo (CLAUDE.md calls it the master copy). Card
+  and legal copy were matched to PartnerStore instead.
+- `plan.mjs` warned the today.html deploy failed: wrangler is not logged in.
+
+### Not done
+- Nothing deployed. Any `dev` → `main` merge ships the Miniswap cards and
+  legal pages even while the post is a draft. Matt has not said to hold them.
+- Voice read of the card and the legal text.
+- `https://miniswap.gg/us?ref=the-hobbinomicon` (the generic link in the
+  script) is inferred and untested.
+
+---
+
 ## 2026-11-17 — Strategy handoff folded in, footer byline deployed
 
 **Deploy:** `77fea54` (merge of `dev` into `main`, pushed). `dev` was then
