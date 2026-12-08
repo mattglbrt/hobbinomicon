@@ -1,0 +1,22 @@
+{
+  "_rules": [
+    "Miniswap affiliate links, keyed by game slug (the filename in src/content/games/).",
+    "A game page renders the Miniswap card only when its value here is a non-empty URL. Empty string or a missing key = no card.",
+    "Link format (Matt, 12-08): a Miniswap category page plus our ref, e.g. https://miniswap.gg/us/category/<publisher>/<game>/listings?ref=the-hobbinomicon. Use only category URLs Matt has given; never guess a category path, a wrong one is a dead end. A link without ?ref=the-hobbinomicon earns nothing.",
+    "Categories Matt gave (12-08): warhammer-40k, warhammer-age-of-sigmar, the-horus-heresy, warhammer-old-world, blood-bowl, necromunda, kill-team, lord-of-the-rings, warhammer-fantasy-battle (all under games-workshop), corvus-belli/infinity, catalyst-game-labs/battletech, steamforged/warmachine, atomic-mass-games/star-wars-legion. The 40k, Horus Heresy, Old World, LotR and Legion links have no directory page yet; use them if one is added.",
+    "Warcry and Warhammer Underworlds point at the Age of Sigmar category, and Mordheim at Warhammer Fantasy Battle (closest match; Miniswap has no category of their own).",
+    "Their terms: no self-purchases, never speak for Miniswap or promise its prices or policies. The card copy is written to that; keep it that way."
+  ],
+  "links": {
+    "blood-bowl": "https://miniswap.gg/us/category/games-workshop/blood-bowl/listings?ref=the-hobbinomicon",
+    "necromunda": "https://miniswap.gg/us/category/games-workshop/necromunda/listings?ref=the-hobbinomicon",
+    "kill-team": "https://miniswap.gg/us/category/games-workshop/kill-team/listings?ref=the-hobbinomicon",
+    "infinity": "https://miniswap.gg/us/category/corvus-belli/infinity/listings?ref=the-hobbinomicon",
+    "battletech": "https://miniswap.gg/us/category/catalyst-game-labs/battletech/listings?ref=the-hobbinomicon",
+    "warmachine": "https://miniswap.gg/us/category/steamforged/warmachine/listings?ref=the-hobbinomicon",
+    "warcry": "https://miniswap.gg/us/category/games-workshop/warhammer-age-of-sigmar/listings?ref=the-hobbinomicon",
+    "warhammer-underworlds": "https://miniswap.gg/us/category/games-workshop/warhammer-age-of-sigmar/listings?ref=the-hobbinomicon",
+    "mordheim": "https://miniswap.gg/us/category/games-workshop/warhammer-fantasy-battle/listings?ref=the-hobbinomicon",
+    "age-of-sigmar-spearhead": "https://miniswap.gg/us/category/games-workshop/warhammer-age-of-sigmar/listings?ref=the-hobbinomicon"
+  }
+}

@@ -18,6 +18,8 @@ import NewsletterSignup from '../../components/NewsletterSignup.astro';
 import SearchMeta from '../../components/SearchMeta.astro';
 import FunnelSection from '../../components/FunnelSection.astro';
 import PartnerStore from '../../components/PartnerStore.astro';
+import MiniswapCard from '../../components/MiniswapCard.astro';
+import miniswap from '../../data/miniswap.json';
 import ListCard from '../../components/ListCard.astro';
 import { getFunnelSuggestions } from '../../utils/funnel';
 import { getGuides, getSeries, getAllVlogEntries, guideUrlWith } from '../../utils/content';
@@ -119,6 +121,9 @@ const allNews = await getCollection('news', ({ data }) => !data.draft);
 const gameNews = sortByDate(
   allNews.filter((n) => n.data.relatedGame?.id === game.id)
 ).slice(0, 6);
+
+// Miniswap affiliate link for this game, if Matt has pasted one (src/data/miniswap.json).
+const miniswapUrl = (miniswap.links as Record<string, string>)[game.id] || '';
 
 // Reference card link list — flatten to array of {label, url}
 const referenceLinks = [
@@ -373,6 +378,8 @@ const lastUpdated = game.data.updatedDate ?? game.data.pubDate;
             <ProseContent>
               <Content />
             </ProseContent>
+
+            {miniswapUrl && <MiniswapCard url={miniswapUrl} game={game.data.title} />}
           </div>
 
           {hasSidebar && (
