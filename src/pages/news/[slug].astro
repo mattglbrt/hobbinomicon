@@ -13,7 +13,9 @@ import { formatDateLong } from '../../utils/formatDate';
 import { getHeroImage, getHeroImageUrl, isImageMetadata } from '../../utils/getHeroImage';
 
 export async function getStaticPaths() {
-  const news = await getCollection('news', ({ data }) => !data.draft);
+  // Drafts get a page on `astro dev` only, so Matt can preview one by URL.
+  // Production builds still skip them, and no index or feed lists them.
+  const news = await getCollection('news', ({ data }) => !data.draft || import.meta.env.DEV);
   return news.map((item) => ({
     params: { slug: item.id },
     props: { item },
