@@ -1,9 +1,9 @@
 # STATUS — The Hobbinomicon · updated 2026-12-29
 
 ## Now
-**Live** (`main` @ `a6c5a0e`, deployed 12-29; `dev` = `main`). **119 games.** PSI mobile is 100.
+**Live** (`main` @ `2109c71`, deployed 12-29; `dev` = `main`). **119 games.** PSI mobile is 100.
 - **Content posting starts Jan 1** (Matt, 12-29; replaces "week of Jan 4").
-- **Motley Crews: Aurelia the Nymph (12-29).** The game page's December section and both _nubmark videos are live. The news post `src/content/news/motley-crews-aurelia-the-nymph.mdx` is **`draft: true`** until Matt reads it for voice. Preview on `astro dev` by URL.
+- **Motley Crews: Aurelia the Nymph (12-29), live:** news post `/news/motley-crews-aurelia-the-nymph/` (a new figure for Motley Crews, not a new game) plus the game page's December section, which links the post.
 - **Monster Friends:** the 1.5 post has been live since 12-11 (no newer release). The game page links the 12/14 core rules file and now shows ~$115 to start and free rules (on `/games/free-rules/`).
 - **Miniswap:** cards on 9 game pages and the legal changes have been live since 12-11. The announcement is the review-video script (full of [FILL IN]s) and stays a draft until the video is filmed.
 - **Game review:** 1 of 119 ticked (TONKS). Argatoria is half done.
@@ -14,13 +14,12 @@
 `npm run refresh-vlogs` is load-bearing (Netlify-built vlogs have no transcript). `npm run build` rewrites `youtube-stats.json`; revert it before committing (`npx astro build` doesn't). npm 11 rewrites `comments-api/package-lock.json` (revert it). Port 4399 is often taken.
 
 ## Next (ranked)
-1. **Matt: voice read of the Nymph post**, then publish: un-draft it, maybe set pubDate to 2027-01-01 so it leads on Jan 1, link it from the Motley Crews game page's December section, and deploy.
-2. **Matt: open `https://miniswap.gg/us?ref=the-hobbinomicon` in a browser once** (curl gets a 403, likely bot protection). Read the card copy and legal text for voice.
-3. **Matt: film the Miniswap review** (list a mini, buy some directly, eBay sold/fee numbers, store trade-in offer), then fill the [FILL IN]s and turn the script into the companion post.
-4. **Overdue: recheck Hallowtide and Steel Psalm** against the release rule. Outlaws stays a draft until it delivers.
-5. **Matt: finish the directory review in `GAME-REVIEW.md`** (Argatoria, then Blood Eagle). `node scripts/game-review.mjs`.
-6. **YouTube OAuth is expired.** Run `npm run youtube-auth` (Hobbinomicon channel) before the next write.
-7. **Matt: real-phone check and voice reads** (homepage, `/games/` drawer, setting intros, TONKS page, Monster Friends 1.5 post). Also: 7 *(verify)* identities, 8 wave-3 one-liners, MESBG tier.
+1. **Matt: open `https://miniswap.gg/us?ref=the-hobbinomicon` in a browser once** (curl gets a 403, likely bot protection). Read the card copy and legal text for voice.
+2. **Matt: film the Miniswap review** (list a mini, buy some directly, eBay sold/fee numbers, store trade-in offer), then fill the [FILL IN]s and turn the script into the companion post.
+3. **Overdue: recheck Hallowtide and Steel Psalm** against the release rule. Outlaws stays a draft until it delivers.
+4. **Matt: finish the directory review in `GAME-REVIEW.md`** (Argatoria, then Blood Eagle). `node scripts/game-review.mjs`.
+5. **YouTube OAuth is expired.** Run `npm run youtube-auth` (Hobbinomicon channel) before the next write.
+6. **Matt: real-phone check and voice reads** (homepage, `/games/` drawer, setting intros, TONKS page, Monster Friends 1.5 post). Also: 7 *(verify)* identities, 8 wave-3 one-liners, MESBG tier.
 
 ## Blockers
 —

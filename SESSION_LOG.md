@@ -6,7 +6,7 @@ Append-only. **Newest entry first.** Pre-existing planning history lives in `roa
 
 ## 2026-12-29 — Motley Crews: Aurelia the Nymph (draft post + live page); Monster Friends price + free rules
 
-**Deployed: `main` @ `a6c5a0e`** (four deploys: `912558c`; `eee7070`; `9ae017f`; `a6c5a0e`).
+**Deployed: `main` @ `2109c71`** (five deploys, last `2109c71`: `912558c`; `eee7070`; `9ae017f`; `a6c5a0e`).
 Handoff from the orchestrator (12-29, year-end push) folded in and deleted.
 
 ### Done
@@ -52,7 +52,8 @@ Handoff from the orchestrator (12-29, year-end push) folded in and deleted.
   Gilbert from his @mattglbrt Substack, delivered by Substack, and an issue
   "may occasionally" include news about his other projects (Matt: "it might
   on occasion"). Both dated December 29, 2026.
-- Deployed: `main` @ `a6c5a0e`; `dev` = `main`.
+- **Nymph post published** (Matt: "should be live... its out now"): draft flag removed, pubDate kept at 12-29, linked from the game page's December section. Matt: it's a new figure for Motley Crews, not a game.
+- Deployed: `main` @ `2109c71`; `dev` = `main`.
 
 ### Handoff items
 - MC + MF news posts: MC drafted; MF disregarded (post already exists).
@@ -60,8 +61,7 @@ Handoff from the orchestrator (12-29, year-end push) folded in and deleted.
 - Substack transfer and YouTube OAuth: still open, carried in STATUS.
 
 ### Open
-- Matt: voice read of the Nymph post, then publish (un-draft, maybe pubDate
-  2027-01-01, link it from the game page, deploy).
+- Nothing from this session.
 
 ---
 
