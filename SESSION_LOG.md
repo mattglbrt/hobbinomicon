@@ -4,6 +4,54 @@ Append-only. **Newest entry first.** Pre-existing planning history lives in `roa
 
 ---
 
+## 2026-12-29 — Motley Crews: Aurelia the Nymph (draft post + live page); Monster Friends price + free rules
+
+**Deployed: `main` @ `eee7070`** (two deploys: `912558c`, then `1cabb4f` + `eee7070`).
+Handoff from the orchestrator (12-29, year-end push) folded in and deleted.
+
+### Done
+- **Motley Crews news post** `src/content/news/motley-crews-aurelia-the-nymph.mdx`,
+  **`draft: true`** for Matt's voice read. Sources: the three links Matt gave
+  (two _nubmark videos, both uploaded 2026-12-21, and the itch page), plus both
+  video transcripts fetched with `scripts/lib/fetch-transcript.js`. Covers the
+  Nymph (first standalone figure class, Advanced roster, $2+, free Frog STL, A4
+  cards, 50% to the Baltic Sea Foundation), her rules (Mage stats, Swim, Shield
+  of Virtue vs all Knights, Frogify), the design story (Ebi's moon-jellyfish
+  sketch, Lady of the Lake), the 3-game battle report, and Board 04 "The Dread
+  River" with water ("proper introduction in an upcoming video"). Written
+  neutral, with no invented first-person lines. Hero:
+  `public/images/news/motley-crews-aurelia-the-nymph/aurelia-the-nymph.jpg`
+  (itch cover). pubDate 12-29, so change it if it should lead on Jan 1.
+- **Motley Crews game page:** "What's new (December 2026)" section with both
+  videos; `updatedDate` 12-29. Deliberately **no link to the draft post**
+  (it would 404 live). Add the link when the post is un-drafted. itch says
+  only "7 days ago", so the page says "around 22 December".
+- **Monster Friends: no new post.** Nothing new since 12-11 (no new Orc the
+  Brand product since July; `products.json` checked). Matt pointed at v1.5 +
+  card format, which the 12-11 post already covers, and said to disregard.
+  Core rules PDF was quietly re-uploaded 12/14 (`..._v1-5.pdf?v=1797291854`):
+  game page now links it. The 12-11 news post still links the 12-11 file
+  (still 200).
+- **Monster Friends prices (Matt):** starter ~$100 → **~$115** (kit is $114.99;
+  still the 75plus band). `rulesPriceUsd` 100 → **0** (rules are free), so it is
+  now on `/games/free-rules/` (verified in `dist/`).
+- **Miniswap: "push it live" not done, and correctly so.** The cards and legal
+  pages have been live since 12-11. The only thing on `dev` was the
+  announcement, which is the video script with ~40 [FILL IN]s. Told Matt,
+  who agreed. The ref link returns 403 to curl (likely bot protection), so a
+  browser click is still needed.
+
+### Handoff items
+- MC + MF news posts: MC drafted; MF disregarded (post already exists).
+- Posting starts **Jan 1** (Matt, 12-29), not the week of Jan 4. Now in STATUS.
+- Substack transfer and YouTube OAuth: still open, carried in STATUS.
+
+### Open
+- Matt: voice read of the Nymph post, then publish (un-draft, maybe pubDate
+  2027-01-01, link it from the game page, deploy).
+
+---
+
 ## 2026-12-11 — Monster Friends 1.5 post, take updated, full deploy (Miniswap cards live)
 
 **Deployed: `main` @ `c3e2c30`** (fast-forward of everything on `dev`:
