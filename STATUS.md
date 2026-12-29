@@ -1,7 +1,7 @@
 # STATUS — The Hobbinomicon · updated 2026-12-29
 
 ## Now
-**Live** (`main` @ `eee7070`, deployed 12-29; `dev` = `main`). **119 games.** PSI mobile is 100.
+**Live** (deployed 12-29; `dev` = `main`). **119 games.** PSI mobile is 100.
 - **Content posting starts Jan 1** (Matt, 12-29; replaces "week of Jan 4").
 - **Motley Crews: Aurelia the Nymph (12-29).** The game page's December section and both _nubmark videos are live. The news post `src/content/news/motley-crews-aurelia-the-nymph.mdx` is **`draft: true`** until Matt reads it for voice. Preview on `astro dev` by URL.
 - **Monster Friends:** the 1.5 post has been live since 12-11 (no newer release). The game page links the 12/14 core rules file and now shows ~$115 to start and free rules (on `/games/free-rules/`).
@@ -9,25 +9,24 @@
 - **Game review:** 1 of 119 ticked (TONKS). Argatoria is half done.
 - **Strategy (11-17, `../strategy/`):** high-production flagships, Pillage starter set first. Quick tips and vlogs go to Alone in the Dungeon.
 - **Goals:** 1,000 subscribers and monetized (448 on 11-17), memberships at 500, 5,000 GA sessions a month (baseline 1,711 in the 28 days to 11-17).
-- **Newsletter:** starts Tue 5 Jan 2027. **Matt transferred the publication to `mattglbrt` on 12-29.** It still lives at `hobbinomicon.substack.com`, so the signup forms (hardcoded) keep working, and the legal pages only say "Substack". The `/newsletter/` first-issue date was corrected from Oct 6 to Jan 5 (`8cbcec4`, on `dev`, not deployed). Never delete the publication.
+- **Newsletter: first issue late January 2027** (Matt, 12-29). Matt transferred the publication to `mattglbrt` on 12-29. It still lives at `hobbinomicon.substack.com`, so the hardcoded signup forms keep working. `/newsletter/` says "late January 2027". Privacy 4.6 and Terms §6 now name Matt Gilbert's @mattglbrt Substack as publisher (both dated Dec 29). Never delete the publication.
 
 `npm run refresh-vlogs` is load-bearing (Netlify-built vlogs have no transcript). `npm run build` rewrites `youtube-stats.json`; revert it before committing (`npx astro build` doesn't). npm 11 rewrites `comments-api/package-lock.json` (revert it). Port 4399 is often taken.
 
 ## Next (ranked)
 1. **Matt: voice read of the Nymph post**, then publish: un-draft it, maybe set pubDate to 2027-01-01 so it leads on Jan 1, link it from the Motley Crews game page's December section, and deploy.
-2. **Deploy `dev`** (the newsletter date fix) before the first issue on Jan 5, with the Nymph post or on its own.
-3. **Matt: open `https://miniswap.gg/us?ref=the-hobbinomicon` in a browser once** (curl gets a 403, likely bot protection). Read the card copy and legal text for voice.
-4. **Matt: film the Miniswap review** (list a mini, buy some directly, eBay sold/fee numbers, store trade-in offer), then fill the [FILL IN]s and turn the script into the companion post.
-5. **Overdue: recheck Hallowtide and Steel Psalm** against the release rule. Outlaws stays a draft until it delivers.
-6. **Matt: finish the directory review in `GAME-REVIEW.md`** (Argatoria, then Blood Eagle). `node scripts/game-review.mjs`.
-7. **YouTube OAuth is expired.** Run `npm run youtube-auth` (Hobbinomicon channel) before the next write.
-8. **Matt: real-phone check and voice reads** (homepage, `/games/` drawer, setting intros, TONKS page, Monster Friends 1.5 post). Also: 7 *(verify)* identities, 8 wave-3 one-liners, MESBG tier.
+2. **Matt: open `https://miniswap.gg/us?ref=the-hobbinomicon` in a browser once** (curl gets a 403, likely bot protection). Read the card copy and legal text for voice.
+3. **Matt: film the Miniswap review** (list a mini, buy some directly, eBay sold/fee numbers, store trade-in offer), then fill the [FILL IN]s and turn the script into the companion post.
+4. **Overdue: recheck Hallowtide and Steel Psalm** against the release rule. Outlaws stays a draft until it delivers.
+5. **Matt: finish the directory review in `GAME-REVIEW.md`** (Argatoria, then Blood Eagle). `node scripts/game-review.mjs`.
+6. **YouTube OAuth is expired.** Run `npm run youtube-auth` (Hobbinomicon channel) before the next write.
+7. **Matt: real-phone check and voice reads** (homepage, `/games/` drawer, setting intros, TONKS page, Monster Friends 1.5 post). Also: 7 *(verify)* identities, 8 wave-3 one-liners, MESBG tier.
 
 ## Blockers
 —
 
 ## Recently done
-- 12-29: Motley Crews Nymph section live + draft news post; Monster Friends ~$115 to start, free rules, 12/14 core rules link. Orchestrator handoff folded in.
+- 12-29: Substack transferred; newsletter now says late January; privacy and terms updated. Motley Crews Nymph section live + draft news post; Monster Friends ~$115 to start, free rules, 12/14 core rules link. Orchestrator handoff folded in.
 - 12-11: Monster Friends 1.5 news post + game page; deployed the Miniswap cards and legal pages.
 - 12-08: Miniswap affiliate card, legal pages, review-video script drafted.
 
