@@ -6,7 +6,7 @@ Append-only. **Newest entry first.** Pre-existing planning history lives in `roa
 
 ## 2026-12-29 — Motley Crews: Aurelia the Nymph (draft post + live page); Monster Friends price + free rules
 
-**Deployed: `main` @ `eee7070`** (two deploys: `912558c`, then `1cabb4f` + `eee7070`).
+**Deployed: `main` @ `a6c5a0e`** (four deploys: `912558c`; `eee7070`; `9ae017f`; `a6c5a0e`).
 Handoff from the orchestrator (12-29, year-end push) folded in and deleted.
 
 ### Done
@@ -40,6 +40,19 @@ Handoff from the orchestrator (12-29, year-end push) folded in and deleted.
   announcement, which is the video script with ~40 [FILL IN]s. Told Matt,
   who agreed. The ref link returns 403 to curl (likely bot protection), so a
   browser click is still needed.
+
+### After the first wrap (same day)
+- **Substack transferred to `mattglbrt`** (Matt, 12-29). Checked: the
+  publication still lives at `hobbinomicon.substack.com` (the `mattglbrt`
+  handle shows on it), so the hardcoded signup forms in `NewsletterSignup.astro`
+  and `newsletter.astro` work unchanged.
+- **First issue is late January 2027** (Matt), not 5 Jan. `/newsletter/` says
+  "late January 2027" (no exact date given; set one when Matt picks it).
+- **Privacy 4.6 + Terms §6** (Matt asked): the newsletter is published by Matt
+  Gilbert from his @mattglbrt Substack, delivered by Substack, and an issue
+  "may occasionally" include news about his other projects (Matt: "it might
+  on occasion"). Both dated December 29, 2026.
+- Deployed: `main` @ `a6c5a0e`; `dev` = `main`.
 
 ### Handoff items
 - MC + MF news posts: MC drafted; MF disregarded (post already exists).

@@ -1,7 +1,7 @@
 # STATUS — The Hobbinomicon · updated 2026-12-29
 
 ## Now
-**Live** (deployed 12-29; `dev` = `main`). **119 games.** PSI mobile is 100.
+**Live** (`main` @ `a6c5a0e`, deployed 12-29; `dev` = `main`). **119 games.** PSI mobile is 100.
 - **Content posting starts Jan 1** (Matt, 12-29; replaces "week of Jan 4").
 - **Motley Crews: Aurelia the Nymph (12-29).** The game page's December section and both _nubmark videos are live. The news post `src/content/news/motley-crews-aurelia-the-nymph.mdx` is **`draft: true`** until Matt reads it for voice. Preview on `astro dev` by URL.
 - **Monster Friends:** the 1.5 post has been live since 12-11 (no newer release). The game page links the 12/14 core rules file and now shows ~$115 to start and free rules (on `/games/free-rules/`).
@@ -9,7 +9,7 @@
 - **Game review:** 1 of 119 ticked (TONKS). Argatoria is half done.
 - **Strategy (11-17, `../strategy/`):** high-production flagships, Pillage starter set first. Quick tips and vlogs go to Alone in the Dungeon.
 - **Goals:** 1,000 subscribers and monetized (448 on 11-17), memberships at 500, 5,000 GA sessions a month (baseline 1,711 in the 28 days to 11-17).
-- **Newsletter: first issue late January 2027** (Matt, 12-29). Matt transferred the publication to `mattglbrt` on 12-29. It still lives at `hobbinomicon.substack.com`, so the hardcoded signup forms keep working. `/newsletter/` says "late January 2027". Privacy 4.6 and Terms §6 now name Matt Gilbert's @mattglbrt Substack as publisher (both dated Dec 29). Never delete the publication.
+- **Newsletter: first issue late January 2027** (Matt, 12-29). Matt transferred the publication to `mattglbrt` on 12-29. It still lives at `hobbinomicon.substack.com`, so the hardcoded signup forms keep working. `/newsletter/` says "late January 2027". Privacy 4.6 and Terms §6 name Matt Gilbert's @mattglbrt Substack as publisher and say issues may occasionally cover his other projects (both dated Dec 29). Never delete the publication.
 
 `npm run refresh-vlogs` is load-bearing (Netlify-built vlogs have no transcript). `npm run build` rewrites `youtube-stats.json`; revert it before committing (`npx astro build` doesn't). npm 11 rewrites `comments-api/package-lock.json` (revert it). Port 4399 is often taken.
 
