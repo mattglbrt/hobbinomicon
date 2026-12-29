@@ -9,13 +9,13 @@
 - **Game review:** 1 of 119 ticked (TONKS). Argatoria is half done.
 - **Strategy (11-17, `../strategy/`):** high-production flagships, Pillage starter set first. Quick tips and vlogs go to Alone in the Dungeon.
 - **Goals:** 1,000 subscribers and monetized (448 on 11-17), memberships at 500, 5,000 GA sessions a month (baseline 1,711 in the 28 days to 11-17).
-- **Newsletter:** starts Tue 5 Jan 2027 under one `mattglbrt` Substack. Transfer the publication, never delete it (the subdomain is hardcoded here and named in the privacy policy and terms).
+- **Newsletter:** starts Tue 5 Jan 2027. **Matt transferred the publication to `mattglbrt` on 12-29.** It still lives at `hobbinomicon.substack.com`, so the signup forms (hardcoded) keep working, and the legal pages only say "Substack". The `/newsletter/` first-issue date was corrected from Oct 6 to Jan 5 (`8cbcec4`, on `dev`, not deployed). Never delete the publication.
 
 `npm run refresh-vlogs` is load-bearing (Netlify-built vlogs have no transcript). `npm run build` rewrites `youtube-stats.json`; revert it before committing (`npx astro build` doesn't). npm 11 rewrites `comments-api/package-lock.json` (revert it). Port 4399 is often taken.
 
 ## Next (ranked)
 1. **Matt: voice read of the Nymph post**, then publish: un-draft it, maybe set pubDate to 2027-01-01 so it leads on Jan 1, link it from the Motley Crews game page's December section, and deploy.
-2. **Before Jan 1: transfer the Substack publication to `mattglbrt`**, then check the hardcoded subdomain, privacy policy and terms.
+2. **Deploy `dev`** (the newsletter date fix) before the first issue on Jan 5, with the Nymph post or on its own.
 3. **Matt: open `https://miniswap.gg/us?ref=the-hobbinomicon` in a browser once** (curl gets a 403, likely bot protection). Read the card copy and legal text for voice.
 4. **Matt: film the Miniswap review** (list a mini, buy some directly, eBay sold/fee numbers, store trade-in offer), then fill the [FILL IN]s and turn the script into the companion post.
 5. **Overdue: recheck Hallowtide and Steel Psalm** against the release rule. Outlaws stays a draft until it delivers.
